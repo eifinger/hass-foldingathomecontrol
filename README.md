@@ -12,6 +12,9 @@
 
 _Component to integrate with [Folding@Home][Folding@Home]._
 
+**This integration is for the Folding@home v7 client.** It does not support
+v8. See [issue #457][v8-support] for updates on v8 support.
+
 **This component will set up the following platforms.**
 
 | Platform | Description                                |
@@ -129,6 +132,7 @@ If you want to contribute to this please read the [Contribution guidelines](CONT
 [<img src="https://raw.githubusercontent.com/eifinger/hass-foldingathomecontrol/main/docs/images/paypal-button.svg" width=150 height=40 style="margin: 5px"/>](https://paypal.me/kevinstillhammer)
 
 [Folding@Home]: https://github.com/eifinger/PyFoldingAtHomeControl
+[v8-support]: https://github.com/eifinger/hass-foldingathomecontrol/issues/457
 [commits-shield]: https://img.shields.io/github/commit-activity/y/eifinger/hass-foldingathomecontrol.svg?style=for-the-badge
 [commits]: https://github.com/eifinger/hass-foldingathomecontrol/commits/main
 [hacs]: https://github.com/hacs/integration
